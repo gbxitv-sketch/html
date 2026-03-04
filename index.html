@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GB CHEATS 2026 - Official Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #05080f; color: white; font-family: 'Inter', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
+        .ff-gradient { background: linear-gradient(90deg, #f97316 0%, #ed213a 100%); }
+        .card-sensi { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); transition: 0.3s; }
+        .val-glow { text-shadow: 0 0 15px rgba(249, 115, 22, 0.6); }
+        
+        /* TELA DE INTRO */
+        #intro-screen {
+            position: fixed; inset: 0; background: #05080f;
+            display: flex; align-items: center; justify-content: center; z-index: 10000;
+        }
+        .intro-text { font-size: 4rem; font-weight: 900; animation: pulse-glow 1s ease-in-out infinite alternate; }
+
+        @keyframes pulse-glow {
+            from { text-shadow: 0 0 10px #f97316; opacity: 0.8; }
+            to { text-shadow: 0 0 30px #ed213a; opacity: 1; }
+        }
+
+        .page { display: none; animation: fadeIn 0.8s ease-in-out; }
+        .page-active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; filter: blur(10px); } to { opacity: 1; filter: blur(0); } }
+
+        /* Botão Flutuante */
+        .float-ws { position: fixed; bottom: 20px; right: 20px; z-index: 999; transition: 0.3s; }
+        .float-ws:hover { transform: scale(1.1); filter: brightness(1.2); }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <div id="intro-screen">
+        <div class="intro-text uppercase tracking-tighter text-center">
+            <span class="text-orange-500">GB</span> <span class="text-white">CHEATS</span>
+            <p class="text-xs tracking-[0.5em] text-gray-500 mt-2">SISTEMA 2026 PRONTO</p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/5511976193174?text=Olá%20GB%20CHEATS!%20Vim%20pelo%20site%20e%20quero%20adquirir%20o%20acesso." target="_blank" class="float-ws bg-green-500 p-4 rounded-2xl shadow-[0_0_20px_rgba(34,197,94,0.4)] flex items-center justify-center">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <nav class="p-6 flex justify-between items-center border-b border-gray-800 bg-[#05080f]/90 backdrop-blur-md sticky top-0 z-50">
+        <h1 onclick="irPara('home')" class="text-2xl font-black text-orange-500 cursor-pointer italic uppercase">GB <span class="text-white">CHEATS</span></h1>
+        <div class="flex gap-4">
+            <button onclick="irPara('sensi')" class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Sensi</button>
+            <button onclick="irPara('home'); document.getElementById('venda').scrollIntoView();" class="ff-gradient px-4 py-2 rounded-lg font-bold uppercase text-[10px]">Loja VIP</button>
+        </div>
+    </nav>
+
+    <main id="home" class="page page-active">
+        <section class="container mx-auto px-6 py-12 text-center">
+            <div class="flex justify-center mb-8">
+                <div class="bg-orange-500/10 border border-orange-500/30 px-4 py-1 rounded-full flex items-center gap-2">
+                    <span class="text-[9px] font-black text-orange-500 uppercase tracking-widest italic">SIGA @GB CHEATS PARA MAIS ATUALIZAÇÕES</span>
+                </div>
+            </div>
+
+            <h2 class="text-6xl md:text-8xl font-black mb-6 uppercase italic tracking-tighter leading-none">DOMÍNIO <span class="text-orange-500 text-glow">TOTAL</span></h2>
+            <p class="text-gray-400 max-w-xl mx-auto mb-10 text-sm md:text-lg">Tecnologia avançada de 2026. A maior taxa de HS do cenário mobile.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-6 mb-20">
+                <button onclick="irPara('sensi')" class="bg-white text-black px-10 py-5 rounded-2xl font-black uppercase text-sm">Gerar Sensi Free</button>
+                <button onclick="document.getElementById('venda').scrollIntoView();" class="ff-gradient px-10 py-5 rounded-2xl font-black uppercase text-sm">Acesso VIP R$ 10</button>
+            </div>
+
+            <div class="max-w-md mx-auto card-sensi p-6 rounded-3xl border-orange-500/40 mb-20">
+                <p class="text-xs font-bold text-gray-500 uppercase mb-2">Vim do TikTok? <i class="fab fa-tiktok"></i></p>
+                <h4 class="text-xl font-black text-white italic">SIGA @GB CHEATS PARA MAIS ATUALIZAÇÕES</h4>
+                <a href="https://www.tiktok.com/@gbcheats" target="_blank" class="text-orange-500 text-[10px] font-bold underline mt-2 block">ABRIR TIKTOK OFICIAL</a>
+            </div>
+        </section>
+
+        <section id="venda" class="container mx-auto px-6 py-20">
+            <div class="bg-zinc-900 border border-white/5 rounded-[3rem] p-12 text-center relative overflow-hidden">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-orange-500/10 rounded-full blur-3xl"></div>
+                <h3 class="text-5xl font-black mb-4 uppercase italic">PAINEL <span class="text-orange-500">VIP</span></h3>
+                <p class="text-gray-500 mb-8">Regedit + Auxílio de Mira + Anti-Ban Bypass.</p>
+                
+                <div class="text-8xl font-black val-glow text-white mb-10">R$ 10,00</div>
+
+                <a href="https://wa.me/5511976193174?text=Olá%20GB%20CHEATS!%20Vim%20pelo%20site%20e%20quero%20o%20acesso%20VIP%20de%2010%20reais." target="_blank" class="ff-gradient px-12 py-6 rounded-2xl font-black text-2xl shadow-2xl inline-block hover:scale-105 transition">
+                    <i class="fab fa-whatsapp mr-2"></i> COMPRAR AGORA
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <main id="sensi" class="page container mx-auto px-6 py-12">
+        <div class="max-w-4xl mx-auto">
+            <button onclick="irPara('home')" class="text-orange-500 mb-8 font-black uppercase text-xs italic tracking-widest">← Voltar para Home</button>
+            
+            <div class="card-sensi p-10 rounded-[3rem] text-center">
+                <h2 class="text-4xl font-black mb-8 uppercase italic tracking-tighter text-orange-500 text-glow">Sensi 200X</h2>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mb-12">
+                    <div class="bg-black/40 p-6 rounded-3xl border border-white/5">
+                        <span class="block text-[10px] text-gray-500 uppercase font-bold mb-1">Geral</span>
+                        <span id="v-geral" class="text-4xl font-black">--</span>
+                    </div>
+                    <div class="bg-black/40 p-6 rounded-3xl border border-white/5">
+                        <span class="block text-[10px] text-gray-500 uppercase font-bold mb-1">2X</span>
+                        <span id="v-2x" class="text-4xl font-black">--</span>
+                    </div>
+                    <div class="bg-black/40 p-6 rounded-3xl border border-white/5">
+                        <span class="block text-[10px] text-gray-500 uppercase font-bold mb-1">4X</span>
+                        <span id="v-4x" class="text-4xl font-black">--</span>
+                    </div>
+                    <div class="bg-black/40 p-6 rounded-3xl border border-white/5">
+                        <span class="block text-[10px] text-gray-500 uppercase font-bold mb-1">Red Dot</span>
+                        <span id="v-red" class="text-4xl font-black">--</span>
+                    </div>
+                    <div class="bg-orange-500/10 p-6 rounded-3xl border border-orange-500/20">
+                        <span class="block text-[10px] text-orange-500 uppercase font-bold mb-1">DPI</span>
+                        <span id="v-dpi" class="text-4xl font-black text-orange-500">--</span>
+                    </div>
+                    <div class="bg-black/40 p-6 rounded-3xl border border-white/5">
+                        <span class="block text-[10px] text-gray-500 uppercase font-bold mb-1">Botão</span>
+                        <span id="v-btn" class="text-4xl font-black">--</span>
+                    </div>
+                </div>
+
+                <button id="btn-gerar" onclick="gerarSensi200()" class="w-full py-6 ff-gradient rounded-2xl font-black uppercase text-xl shadow-xl">
+                    CALIBRAR SISTEMA
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="p-10 text-center text-gray-700 text-[10px] uppercase font-bold tracking-[0.5em]">
+        GB CHEATS &copy; 2026 | TIKTOK: @GBCHEATS
+    </footer>
+
+    <script>
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const intro = document.getElementById('intro-screen');
+                intro.style.transition = 'opacity 0.8s';
+                intro.style.opacity = '0';
+                setTimeout(() => intro.style.display = 'none', 800);
+            }, 2000);
+        });
+
+        function irPara(idPagina) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('page-active'));
+            document.getElementById(idPagina).classList.add('page-active');
+            window.scrollTo(0, 0);
+        }
+
+        function gerarSensi200() {
+            const btn = document.getElementById('btn-gerar');
+            btn.innerText = "CALCULANDO...";
+            setTimeout(() => {
+                document.getElementById('v-geral').innerText = Math.floor(Math.random() * (200 - 188 + 1)) + 188;
+                document.getElementById('v-red').innerText = Math.floor(Math.random() * (200 - 194 + 1)) + 194;
+                document.getElementById('v-2x').innerText = Math.floor(Math.random() * (200 - 182 + 1)) + 182;
+                document.getElementById('v-4x').innerText = Math.floor(Math.random() * (200 - 191 + 1)) + 191;
+                document.getElementById('v-dpi').innerText = [411, 480, 580, 600, 720, 800, 960][Math.floor(Math.random() * 7)];
+                document.getElementById('v-btn').innerText = Math.floor(Math.random() * (50 - 38 + 1)) + 38 + "%";
+                btn.innerText = "SISTEMA CALIBRADO!";
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
